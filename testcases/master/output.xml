@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.5 on win32)" generated="2026-02-14T11:56:17.332940" rpa="false" schemaversion="5">
+<suite id="s1" name="Hotel verify" source="C:\.QA\cu_robot_framework\testcases\master\Hotel_verify.robot">
+<test id="s1-t1" name="Verify resister hotel with all input" line="9">
+<kw name="Open Hotel Browser" owner="keywordHotel">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:18.100731" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>${WEB_BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-14T11:56:18.099729" elapsed="1.785280"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-14T11:56:19.886015" elapsed="0.465639"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:20.352716" elapsed="0.052626"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:18.097665" elapsed="2.307677"/>
+</kw>
+<kw name="Input firstname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:20.408341" level="INFO">Typing text 'Jonathan' into text field '//*[@id="input_comp-lt33fcq41"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<arg>${hotel_booking_firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:20.407347" elapsed="0.126894"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:20.406344" elapsed="0.128904"/>
+</kw>
+<kw name="Input lastname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:20.541587" level="INFO">Typing text 'Stanton' into text field '//*[@id="input_comp-lt33fcs1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcs1"]</arg>
+<arg>${hotel_booking_lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:20.541587" elapsed="0.268926"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:20.540539" elapsed="0.269974"/>
+</kw>
+<kw name="Input phone" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:20.812514" level="INFO">Typing text '0899999999' into text field '//*[@id="input_comp-lt33fcsi1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsi1"]</arg>
+<arg>${hotel_booking_mobile_phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:20.811513" elapsed="0.170148"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:20.811513" elapsed="0.171149"/>
+</kw>
+<kw name="Input email" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:20.984679" level="INFO">Typing text 'mybooking@email.com' into text field '//*[@id="input_comp-lt33fcsf1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsf1"]</arg>
+<arg>${hotel_booking_email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:20.984679" elapsed="0.146032"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:20.983166" elapsed="0.148589"/>
+</kw>
+<kw name="Number of adults" owner="keywordHotel">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:21.133265" elapsed="0.026624"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:21.159889" level="INFO">Clicking element '//*[@id="collection_comp-lt33fcsl1"]'.</msg>
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:21.159889" elapsed="0.105944"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@class="P6sHUt"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:21.266831" elapsed="1.114689"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:22.382526" level="INFO">Clicking element '//*[@class="P6sHUt" and contains(text(), '3')]'.</msg>
+<arg>//*[@class="P6sHUt" and contains(text(), '${number_of_adults}')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:22.381520" elapsed="0.111116"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:21.132258" elapsed="1.360378"/>
+</kw>
+<kw name="Input pet" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:22.494648" level="INFO">Clicking element '//*[@class='MnMHAd wixui-radio-button-group__input-selection']'.</msg>
+<arg>//*[@class='MnMHAd wixui-radio-button-group__input-selection']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:22.493643" elapsed="0.130195"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:22.493643" elapsed="0.130195"/>
+</kw>
+<kw name="Input note" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:22.625835" level="INFO">Typing text 'add one more breakfast for children' into text field '//*[@id="input_comp-lt33fct3"]'.</msg>
+<arg>//*[@id="input_comp-lt33fct3"]</arg>
+<arg>${hotel_booking_note}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:22.624835" elapsed="0.206732"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:22.624835" elapsed="0.206732"/>
+</kw>
+<kw name="Input accept" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:22.834079" level="INFO">Clicking element '//*[@class="cCdhN7"]'.</msg>
+<arg>//*[@class="cCdhN7"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:22.834079" elapsed="0.098311"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:22.833075" elapsed="0.099315"/>
+</kw>
+<kw name="Input submit" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:22.933407" level="INFO">Clicking element '//*[@class="l7_2fn wixui-button__label"]'.</msg>
+<arg>//*[@class="l7_2fn wixui-button__label"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:22.933407" elapsed="0.127415"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:22.933407" elapsed="0.128922"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-14T11:56:23.065508" elapsed="3.218613"/>
+</kw>
+<tag>all_input</tag>
+<tag>valid</tag>
+<status status="PASS" start="2026-02-14T11:56:18.095650" elapsed="8.189804"/>
+</test>
+<test id="s1-t2" name="Verify resister hotel with empty firstname" line="22">
+<kw name="Open Hotel Browser" owner="keywordHotel">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:26.290509" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>${WEB_BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-14T11:56:26.289511" elapsed="3.097265"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-14T11:56:29.388005" elapsed="0.032389"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:29.420394" elapsed="0.030076"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:26.288461" elapsed="3.162009"/>
+</kw>
+<kw name="Input lastname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:29.451467" level="INFO">Typing text 'Stanton' into text field '//*[@id="input_comp-lt33fcs1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcs1"]</arg>
+<arg>${hotel_booking_lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:29.451467" elapsed="0.212161"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:29.450470" elapsed="0.213158"/>
+</kw>
+<kw name="Input phone" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:29.665623" level="INFO">Typing text '0899999999' into text field '//*[@id="input_comp-lt33fcsi1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsi1"]</arg>
+<arg>${hotel_booking_mobile_phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:29.664620" elapsed="0.204867"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:29.664620" elapsed="0.204867"/>
+</kw>
+<kw name="Input email" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:29.871830" level="INFO">Typing text 'mybooking@email.com' into text field '//*[@id="input_comp-lt33fcsf1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsf1"]</arg>
+<arg>${hotel_booking_email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:29.870500" elapsed="0.148494"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:29.869487" elapsed="0.149507"/>
+</kw>
+<kw name="Number of adults" owner="keywordHotel">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:30.023538" elapsed="0.020898"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:30.046439" level="INFO">Clicking element '//*[@id="collection_comp-lt33fcsl1"]'.</msg>
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:30.045445" elapsed="0.156898"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@class="P6sHUt"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:30.202847" elapsed="0.930481"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:31.134646" level="INFO">Clicking element '//*[@class="P6sHUt" and contains(text(), '3')]'.</msg>
+<arg>//*[@class="P6sHUt" and contains(text(), '${number_of_adults}')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:31.133328" elapsed="0.107918"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:30.023538" elapsed="1.217708"/>
+</kw>
+<kw name="Input pet" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:31.243263" level="INFO">Clicking element '//*[@class='MnMHAd wixui-radio-button-group__input-selection']'.</msg>
+<arg>//*[@class='MnMHAd wixui-radio-button-group__input-selection']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:31.242259" elapsed="0.089357"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:31.242259" elapsed="0.089357"/>
+</kw>
+<kw name="Input note" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:31.333644" level="INFO">Typing text 'add one more breakfast for children' into text field '//*[@id="input_comp-lt33fct3"]'.</msg>
+<arg>//*[@id="input_comp-lt33fct3"]</arg>
+<arg>${hotel_booking_note}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:31.333644" elapsed="0.153620"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:31.332616" elapsed="0.154648"/>
+</kw>
+<kw name="Input accept" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:31.488835" level="INFO">Clicking element '//*[@class="cCdhN7"]'.</msg>
+<arg>//*[@class="cCdhN7"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:31.488835" elapsed="0.128299"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:31.488331" elapsed="0.128803"/>
+</kw>
+<kw name="Input submit" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:31.619139" level="INFO">Clicking element '//*[@class="l7_2fn wixui-button__label"]'.</msg>
+<arg>//*[@class="l7_2fn wixui-button__label"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:31.619139" elapsed="0.150217"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:31.618136" elapsed="0.151220"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-14T11:56:31.772860" elapsed="2.311148"/>
+</kw>
+<tag>empty</tag>
+<tag>invalid</tag>
+<status status="PASS" start="2026-02-14T11:56:26.287460" elapsed="7.797757"/>
+</test>
+<test id="s1-t3" name="Verify resister hotel with empty lastname" line="35">
+<kw name="Open Hotel Browser" owner="keywordHotel">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:34.089611" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>${WEB_BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-14T11:56:34.089611" elapsed="2.144838"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.234449" elapsed="0.028703"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.263152" elapsed="0.032505"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:34.088610" elapsed="2.207047"/>
+</kw>
+<kw name="Input firstname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:36.296654" level="INFO">Typing text 'Jonathan' into text field '//*[@id="input_comp-lt33fcq41"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<arg>${hotel_booking_firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.296654" elapsed="0.125914"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:36.296654" elapsed="0.125914"/>
+</kw>
+<kw name="Input phone" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:36.423574" level="INFO">Typing text '0899999999' into text field '//*[@id="input_comp-lt33fcsi1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsi1"]</arg>
+<arg>${hotel_booking_mobile_phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.423574" elapsed="0.252883"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:36.423574" elapsed="0.253882"/>
+</kw>
+<kw name="Input email" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:36.680580" level="INFO">Typing text 'mybooking@email.com' into text field '//*[@id="input_comp-lt33fcsf1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsf1"]</arg>
+<arg>${hotel_booking_email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.679580" elapsed="0.109103"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:36.678456" elapsed="0.111228"/>
+</kw>
+<kw name="Number of adults" owner="keywordHotel">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.789684" elapsed="0.031192"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:36.822386" level="INFO">Clicking element '//*[@id="collection_comp-lt33fcsl1"]'.</msg>
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.820876" elapsed="0.107617"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@class="P6sHUt"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:36.929493" elapsed="1.366536"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:38.297221" level="INFO">Clicking element '//*[@class="P6sHUt" and contains(text(), '3')]'.</msg>
+<arg>//*[@class="P6sHUt" and contains(text(), '${number_of_adults}')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:38.297221" elapsed="0.127943"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:36.789684" elapsed="1.636477"/>
+</kw>
+<kw name="Input pet" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:38.431164" level="INFO">Clicking element '//*[@class='MnMHAd wixui-radio-button-group__input-selection']'.</msg>
+<arg>//*[@class='MnMHAd wixui-radio-button-group__input-selection']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:38.431164" elapsed="0.135381"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:38.430163" elapsed="0.137381"/>
+</kw>
+<kw name="Input note" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:38.569555" level="INFO">Typing text 'add one more breakfast for children' into text field '//*[@id="input_comp-lt33fct3"]'.</msg>
+<arg>//*[@id="input_comp-lt33fct3"]</arg>
+<arg>${hotel_booking_note}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:38.569555" elapsed="0.255783"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:38.568546" elapsed="0.256792"/>
+</kw>
+<kw name="Input accept" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:38.826348" level="INFO">Clicking element '//*[@class="cCdhN7"]'.</msg>
+<arg>//*[@class="cCdhN7"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:38.826348" elapsed="0.102701"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:38.826348" elapsed="0.102701"/>
+</kw>
+<kw name="Input submit" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:38.931365" level="INFO">Clicking element '//*[@class="l7_2fn wixui-button__label"]'.</msg>
+<arg>//*[@class="l7_2fn wixui-button__label"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:38.930366" elapsed="0.131248"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:38.930366" elapsed="0.132248"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-14T11:56:39.064769" elapsed="2.251623"/>
+</kw>
+<tag>empty</tag>
+<tag>invalid</tag>
+<status status="PASS" start="2026-02-14T11:56:34.086612" elapsed="7.230778"/>
+</test>
+<test id="s1-t4" name="Verify resister hotel with empty email" line="48">
+<kw name="Open Hotel Browser" owner="keywordHotel">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:41.321390" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>${WEB_BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-14T11:56:41.321390" elapsed="3.478103"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-14T11:56:44.800497" elapsed="0.043455"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:44.845964" elapsed="0.042874"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:41.320389" elapsed="3.569448"/>
+</kw>
+<kw name="Input firstname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:44.891662" level="INFO">Typing text 'Jonathan' into text field '//*[@id="input_comp-lt33fcq41"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<arg>${hotel_booking_firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:44.891662" elapsed="0.351251"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:44.890342" elapsed="0.352571"/>
+</kw>
+<kw name="Input lastname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:45.244921" level="INFO">Typing text 'Stanton' into text field '//*[@id="input_comp-lt33fcs1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcs1"]</arg>
+<arg>${hotel_booking_lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:45.243917" elapsed="0.147299"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:45.243917" elapsed="0.147299"/>
+</kw>
+<kw name="Input phone" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:45.394729" level="INFO">Typing text '0899999999' into text field '//*[@id="input_comp-lt33fcsi1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsi1"]</arg>
+<arg>${hotel_booking_mobile_phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:45.393723" elapsed="0.187255"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:45.393723" elapsed="0.187255"/>
+</kw>
+<kw name="Number of adults" owner="keywordHotel">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:45.584235" elapsed="0.052212"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:45.637451" level="INFO">Clicking element '//*[@id="collection_comp-lt33fcsl1"]'.</msg>
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:45.637451" elapsed="0.104587"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@class="P6sHUt"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:45.742543" elapsed="1.401636"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:47.145218" level="INFO">Clicking element '//*[@class="P6sHUt" and contains(text(), '3')]'.</msg>
+<arg>//*[@class="P6sHUt" and contains(text(), '${number_of_adults}')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:47.144702" elapsed="0.080374"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:45.583731" elapsed="1.641345"/>
+</kw>
+<kw name="Input pet" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:47.226081" level="INFO">Clicking element '//*[@class='MnMHAd wixui-radio-button-group__input-selection']'.</msg>
+<arg>//*[@class='MnMHAd wixui-radio-button-group__input-selection']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:47.226081" elapsed="0.079698"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:47.226081" elapsed="0.079698"/>
+</kw>
+<kw name="Input note" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:47.307785" level="INFO">Typing text 'add one more breakfast for children' into text field '//*[@id="input_comp-lt33fct3"]'.</msg>
+<arg>//*[@id="input_comp-lt33fct3"]</arg>
+<arg>${hotel_booking_note}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:47.306779" elapsed="0.179260"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:47.306779" elapsed="0.179260"/>
+</kw>
+<kw name="Input accept" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:47.487044" level="INFO">Clicking element '//*[@class="cCdhN7"]'.</msg>
+<arg>//*[@class="cCdhN7"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:47.487044" elapsed="0.093883"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:47.487044" elapsed="0.093883"/>
+</kw>
+<kw name="Input submit" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:47.582955" level="INFO">Clicking element '//*[@class="l7_2fn wixui-button__label"]'.</msg>
+<arg>//*[@class="l7_2fn wixui-button__label"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:47.582435" elapsed="0.099834"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:47.581431" elapsed="0.100838"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-14T11:56:47.683649" elapsed="2.275889"/>
+</kw>
+<tag>empty</tag>
+<tag>invalid</tag>
+<status status="PASS" start="2026-02-14T11:56:41.319390" elapsed="8.641204"/>
+</test>
+<test id="s1-t5" name="Verify resister hotel with empty phone" line="61">
+<kw name="Open Hotel Browser" owner="keywordHotel">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:49.968058" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>${WEB_BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-14T11:56:49.967058" elapsed="7.861133"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-14T11:56:57.828191" elapsed="0.028640"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:57.857830" elapsed="0.049031"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:49.966060" elapsed="7.940801"/>
+</kw>
+<kw name="Input firstname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:57.908865" level="INFO">Typing text 'Jonathan' into text field '//*[@id="input_comp-lt33fcq41"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcq41"]</arg>
+<arg>${hotel_booking_firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:57.907860" elapsed="0.168776"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:57.907860" elapsed="0.168776"/>
+</kw>
+<kw name="Input lastname" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:58.079473" level="INFO">Typing text 'Stanton' into text field '//*[@id="input_comp-lt33fcs1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcs1"]</arg>
+<arg>${hotel_booking_lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:58.077637" elapsed="0.245584"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:58.077637" elapsed="0.245584"/>
+</kw>
+<kw name="Input email" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:58.325217" level="INFO">Typing text 'mybooking@email.com' into text field '//*[@id="input_comp-lt33fcsf1"]'.</msg>
+<arg>//*[@id="input_comp-lt33fcsf1"]</arg>
+<arg>${hotel_booking_email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:58.325217" elapsed="0.125601"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:58.324713" elapsed="0.126105"/>
+</kw>
+<kw name="Number of adults" owner="keywordHotel">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:58.452607" elapsed="0.026160"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:56:58.480273" level="INFO">Clicking element '//*[@id="collection_comp-lt33fcsl1"]'.</msg>
+<arg>//*[@id="collection_comp-lt33fcsl1"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:56:58.478767" elapsed="0.146265"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@class="P6sHUt"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-14T11:56:58.626034" elapsed="1.797433"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:57:00.423972" level="INFO">Clicking element '//*[@class="P6sHUt" and contains(text(), '3')]'.</msg>
+<arg>//*[@class="P6sHUt" and contains(text(), '${number_of_adults}')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:57:00.423467" elapsed="0.156751"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:56:58.452607" elapsed="2.128612"/>
+</kw>
+<kw name="Input pet" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:57:00.582726" level="INFO">Clicking element '//*[@class='MnMHAd wixui-radio-button-group__input-selection']'.</msg>
+<arg>//*[@class='MnMHAd wixui-radio-button-group__input-selection']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:57:00.582726" elapsed="0.169686"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:57:00.582221" elapsed="0.170697"/>
+</kw>
+<kw name="Input note" owner="keywordHotel">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:57:00.753922" level="INFO">Typing text 'add one more breakfast for children' into text field '//*[@id="input_comp-lt33fct3"]'.</msg>
+<arg>//*[@id="input_comp-lt33fct3"]</arg>
+<arg>${hotel_booking_note}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:57:00.753922" elapsed="0.219821"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:57:00.752918" elapsed="0.220825"/>
+</kw>
+<kw name="Input accept" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:57:00.978165" level="INFO">Clicking element '//*[@class="cCdhN7"]'.</msg>
+<arg>//*[@class="cCdhN7"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:57:00.977164" elapsed="0.105490"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:57:00.977164" elapsed="0.106591"/>
+</kw>
+<kw name="Input submit" owner="keywordHotel">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-14T11:57:01.085761" level="INFO">Clicking element '//*[@class="l7_2fn wixui-button__label"]'.</msg>
+<arg>//*[@class="l7_2fn wixui-button__label"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-14T11:57:01.084761" elapsed="0.102570"/>
+</kw>
+<status status="PASS" start="2026-02-14T11:57:01.084761" elapsed="0.102570"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-14T11:57:01.188766" elapsed="2.976280"/>
+</kw>
+<tag>empty</tag>
+<tag>invalid</tag>
+<status status="PASS" start="2026-02-14T11:56:49.964051" elapsed="14.202005"/>
+</test>
+<status status="PASS" start="2026-02-14T11:56:17.335973" elapsed="46.833441"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">all_input</stat>
+<stat pass="4" fail="0" skip="0">empty</stat>
+<stat pass="4" fail="0" skip="0">invalid</stat>
+<stat pass="1" fail="0" skip="0">valid</stat>
+</tag>
+<suite>
+<stat name="Hotel verify" id="s1" pass="5" fail="0" skip="0">Hotel verify</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
